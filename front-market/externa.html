@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Consulta Externa</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Consulta Externa de Produto</h2>
+
+    <input type="text" id="extCode" placeholder="Código de barras">
+    <button onclick="buscarExterno()">Buscar</button>
+
+    <div id="resultado" style="margin-top:20px; display:none;">
+        <h3>Resultado:</h3>
+        <p><b>Código:</b> <span id="resCode"></span></p>
+        <p><b>Descrição:</b> <span id="resDesc"></span></p>
+        <p><b>Validade:</b> <span id="resValidate"></span></p>
+        <p><b>Lote:</b> <span id="resLote"></span></p>
+
+        <button id="btnCadastrar" style="display:none;" onclick="irCadastrar()">Cadastrar Produto</button>
+    </div>
+</div>
+
+<script src="/js/externa.js"></script>
+</body>
+</html>

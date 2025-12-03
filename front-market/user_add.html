@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<title>Cadastrar Usuário</title>
+</head>
+<body>
+<div class="container">
+<h2>Cadastrar Usuário</h2>
+<input id="name" placeholder="Nome">
+<input id="email" placeholder="Email">
+<input id="password" type="password" placeholder="Senha">
+<button onclick="addUser()">Salvar</button>
+<button onclick="location.href='dashboard.html'">Voltar</button>
+<p id="msg"></p>
+</div>
+
+
+<script src="js/api.js"></script>
+<script src="js/user_add.js"></script>
+</body>
+</html>

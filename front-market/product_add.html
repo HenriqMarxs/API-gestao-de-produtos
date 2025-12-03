@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<title>Cadastrar Produto</title>
+</head>
+<body>
+<div class="container">
+<h2>Cadastrar Produto</h2>
+<input id="codebar" placeholder="Código de Barras">
+<input id="description" placeholder="Descrição">
+<input id="validate" placeholder="Validade (AAAA-MM-DD)">
+<input id="price" type="number" placeholder="Preço">
+<input id="lote" placeholder="Lote">
+<button onclick="addProduct()">Salvar</button>
+<button onclick="location.href='dashboard.html'">Voltar</button>
+<p id="msg"></p>
+</div>
+
+
+<script src="js/api.js"></script>
+<script src="js/product_add.js"></script>
+</body>
+</html>
